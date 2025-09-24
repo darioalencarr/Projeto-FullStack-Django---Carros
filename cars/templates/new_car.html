@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+
+# para o .as_table funcionar
+# ele precisa estar dentro de
+# tag html table
+
+{% block content %}
+    <form method="post" enctype="multipart/form-data">
+        {% csrf_token %}
+
+        <table>
+            {{ form.as_table }}
+        </table>
+
+        <input type="submit" value="Cadastrar" class="btn btn-primary">
+
+    </form>
+{% endblock %}
